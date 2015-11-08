@@ -12,7 +12,7 @@ Welcome to the Bricklayer wiki!
 ###1.2.3. BLFlexView
 ###1.2.4. BLScrollView
 
-##1.3. [Widgets Web组件](https://github.com/Colormark/Bricklayer/wiki/BLGadget)
+##1.3. [Widgets Web组件](https://github.com/Colormark/Bricklayer/wiki/Widgets)
 ###1.3.1. BLTableView
 ###1.3.2. BLGridView
 ###1.3.3. BLDetailView
