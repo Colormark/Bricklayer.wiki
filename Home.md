@@ -9,7 +9,7 @@ Welcome to the Bricklayer wiki!
 ##1.2. [Layout 布局](https://github.com/Colormark/Bricklayer/wiki/BLLayout)
 ###1.2.1. BLSenceView
 ###1.2.2. BLSectionView
-###1.2.3. BLFlexView
+###1.2.3. [BLFlexView](https://github.com/Colormark/Bricklayer/wiki/BLFlexView)
 ###1.2.4. BLScrollView
 
 ##1.3. [Widgets Web组件](https://github.com/Colormark/Bricklayer/wiki/Widgets)
