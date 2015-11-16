@@ -17,4 +17,3 @@ BL框架为BLView增加了一些常用的样式，注意这些方法只能添加
 阴影 | bl-view-shadow | 常规阴影，适合中型体积的box
 大阴影 | bl-view-shadow-lg | 大型阴影，适合modal窗口
 
-详见demo
